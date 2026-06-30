@@ -1,0 +1,97 @@
+# Identité visuelle
+
+## Personnalité de la marque
+
+La marque est :
+
+* Sérieuse
+* Fiable
+* Élégante
+* Moderne
+* Minimaliste
+
+La marque n'est pas :
+
+* Ludique
+* Enfantine
+* Surchargée
+* Tape-à-l'œil
+* Excessivement luxueuse
+
+---
+
+## Philosophie de design
+
+Chaque écran doit respecter les principes suivants :
+
+* Simplicité avant tout
+* Beaucoup d'espace vide
+* Peu de couleurs
+* Peu d'effets visuels
+* Informations organisées clairement
+* pas de dégradé
+* pas de sticker, que des icônes pro
+
+Chaque élément affiché doit avoir une utilité.
+
+---
+
+## Palette de couleurs
+
+Couleur principale :
+#f88112
+
+Couleur secondaire :
+#111111
+
+Couleur de fond :
+#FAFAFA
+
+Aucune autre couleur ne doit être utilisée de manière permanente dans l'interface.
+
+Les couleurs de succès, erreur et avertissement sont uniquement utilisées pour les messages système.
+
+---
+
+## Typographie
+
+Police principale :
+
+SF Pro Display
+
+Style typographique :
+
+* Titres : SemiBold
+* Sous-titres : Medium
+* Texte courant : Regular
+
+Aucune police décorative ou fantaisie.
+
+---
+
+## Style des composants
+
+Boutons :
+
+* Coins arrondis
+* Design simple
+* Pas de dégradés
+* Pas d'effets brillants
+
+Cartes :
+
+* Fond blanc
+* Ombres très légères
+* Espacement généreux
+
+Icônes :
+
+* Simples
+* Modernes
+* Uniformes
+
+Animations :
+
+* Rapides
+* Fluides
+* Discrètes

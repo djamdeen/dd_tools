@@ -1,0 +1,10 @@
+Convertisseur de devises
+Générateur de mots de passe
+Générateur de QR Code
+Générateur de UUID
+Compresseur d'images
+Redimensionneur d'images
+Fusionner plusieurs PDF
+Convertisseur d'heure
+Chronomètre
+Convertisseur de mesure
